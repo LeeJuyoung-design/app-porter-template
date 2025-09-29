@@ -1,0 +1,10 @@
+{
+  "appId": "com.example.appporter",
+  "appName": "app-porter-template",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}
